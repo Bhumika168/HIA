@@ -99,7 +99,5 @@ hia/
 
 This project is licensed under the MIT License - see the [LICENSE](https://github.com/harshhh28/hia/blob/main/LICENSE) file for details.
 
-## 🙋‍♂️ Author
 
-Created by [Mehul Raj](https://github.com/bleu-PANDA)
 
